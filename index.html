@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="用十六道情境题，从十二位中国古代人物中找到与你最相似的一位。">
+<title>千古照面 · 历史人物性格测试</title>
+<style>
+:root{color-scheme:dark;--bg:#1c1716;--panel:#26201e;--ink:#f4e8d5;--muted:#c6b6a5;--gold:#e7b887;--line:#59463d;--red:#a53f32;--serif:"Songti SC","STSong","SimSun",serif}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 68% 0,#392520 0,transparent 66%),var(--bg);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC",sans-serif;line-height:1.65}button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}[hidden]{display:none!important}a{color:var(--gold)}.shell{width:min(1120px,calc(100% - 56px));margin:auto}.mast,.foot{display:flex;align-items:center;justify-content:space-between;gap:16px;color:var(--muted);font-size:.875rem}.mast{border-bottom:1px solid var(--line);min-height:76px}.brand{display:flex;gap:12px;align-items:center;color:var(--ink);font:700 1.15rem var(--serif);letter-spacing:.16em}.seal{display:grid;place-items:center;width:34px;height:34px;background:var(--red);color:#fff3dd;border:1px solid #dc825f;border-radius:4px;transform:rotate(-5deg);letter-spacing:0}.foot{border-top:1px solid var(--line);padding:18px 0 28px;flex-wrap:wrap}.hero{min-height:560px;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:38px;padding:56px 0 48px}.eyebrow{color:var(--gold);font-size:.875rem;letter-spacing:.2em;margin:0 0 14px}.hero h1{font:700 clamp(2.7rem,6.1vw,5.2rem)/1.15 var(--serif);margin:0 0 24px;letter-spacing:.015em}.hero h1 span{color:var(--gold)}.intro{color:var(--muted);max-width:36em;margin:0 0 28px}.actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.btn{border:1px solid var(--line);border-radius:5px;padding:10px 20px;background:transparent;color:var(--ink);min-height:46px}.btn:hover{border-color:var(--gold)}.primary{background:#aa4737;border-color:#c4604c;color:#fff4e6;font-weight:700}.primary:hover{background:#bc5140}.btn:disabled{opacity:.45;cursor:default}.meta{font-size:.875rem;color:var(--muted)}.art{display:grid;place-items:center;position:relative;isolation:isolate;overflow:hidden;min-height:415px;border:1px solid #785244;border-radius:54% 54% 8px 8px;background:radial-gradient(ellipse at 50% 58%,#834a36 0,#4d2e26 44%,#241b19 80%)}.art:before,.art:after{content:"";position:absolute;border:1px solid #d3986d66;border-radius:50%;width:72%;aspect-ratio:1;z-index:-1}.art:after{width:84%;border-style:dashed}.art-word{font:700 clamp(5.5rem,15vw,11rem) var(--serif);color:#e5be94;transform:rotate(-10deg);text-shadow:4px 8px 35px #221311}.art-caption{position:absolute;bottom:26px;letter-spacing:.28em;color:#e9c4a6;font-size:.875rem}.quiz,.result{max-width:790px;margin:48px auto 56px}.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:clamp(20px,5vw,42px)}.quiz-top{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.875rem}progress{width:100%;height:8px;display:block;margin:12px 0 24px;border:0;border-radius:20px;overflow:hidden;background:#4a3931;color:#cd825b}progress::-webkit-progress-bar{background:#4a3931}progress::-webkit-progress-value{background:#cd825b}progress::-moz-progress-bar{background:#cd825b}fieldset{padding:0;border:0;margin:0;min-inline-size:0}legend,.section-title{font:700 clamp(1.45rem,3.5vw,2.1rem)/1.35 var(--serif);margin:0 0 18px;padding:0}legend:focus,.section-title:focus{outline:none}.option{position:relative;display:flex;align-items:center;gap:12px;padding:12px 14px;margin:0 0 9px;border:1px solid var(--line);border-radius:6px;cursor:pointer;color:var(--ink)}.option:has(input:checked){background:#57332a;border-color:#d39369}.option:hover{border-color:var(--gold)}.option input{accent-color:#e59b72;width:18px;height:18px;flex:none;margin:0}.quiz-actions{justify-content:space-between;margin-top:16px}.result-head{display:flex;gap:18px;align-items:center;margin-bottom:14px}.result-seal{font:700 2rem var(--serif);width:59px;height:59px;flex:none}.result h2{font:700 clamp(2.5rem,8vw,4rem)/1.1 var(--serif);margin:0}.result h3{margin:24px 0 8px;font-size:1.15rem}.result p{margin:8px 0}.result .eyebrow{margin:0}.result .profile{color:var(--gold);margin:9px 0}.result .muted{color:var(--muted)}.dimensions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 18px}.dimension{background:#302621;border:1px solid var(--line);border-radius:5px;padding:9px 12px}.dimension b{display:block;font-size:.95rem}.dimension small{display:block;color:var(--muted);font-size:.875rem}.track{height:6px;background:#59443a;margin:7px 0 3px;position:relative;border-radius:6px}.track:before{content:"";position:absolute;left:50%;height:100%;border-left:1px solid #c2a898}.marker{position:absolute;top:-2px;width:10px;height:10px;background:var(--gold);border-radius:50%;transform:translateX(-50%)}details{margin:16px 0;color:var(--muted)}summary{cursor:pointer;color:var(--gold)}.result .actions{margin-top:22px}.alt{padding:10px 0;border-bottom:1px solid var(--line)}.alt:last-child{border-bottom:0}
+@media(max-width:690px){.shell{width:calc(100% - 32px)}.mast{min-height:60px}.hero{min-height:0;grid-template-columns:1fr;gap:28px;padding:38px 0 30px}.hero h1{margin-bottom:16px}.art{min-height:260px;max-width:430px;width:100%;justify-self:center}.art:before{width:47%}.art:after{width:55%}.quiz,.result{margin:24px auto 34px}}@media(max-width:390px){.dimensions{grid-template-columns:1fr}.mast .meta{font-size:.78rem}}
+</style>
+<style>
+.art{align-content:center;gap:16px;min-height:415px}.hero-portraits{display:flex;align-items:center;justify-content:center;gap:10px;width:92%;transform:translateY(4px)}.portrait{display:block;width:76px;height:76px;image-rendering:pixelated;border:1px solid #b67a59;background:#493232;border-radius:6px;flex:none}.hero-portraits .portrait{width:25%;height:auto;aspect-ratio:1;box-shadow:0 10px 24px #1b1010a0}.hero-portraits .portrait:nth-child(2){width:40%;position:relative;z-index:1;transform:translateY(-10px);border:2px solid #e7b887}.art-caption{bottom:46px}.result-head .portrait{width:clamp(84px,18vw,142px);height:auto;aspect-ratio:1}.alt{display:flex;gap:14px;align-items:center}.alt p{margin:4px 0}.alt .portrait{width:56px;height:56px}.gallery{margin:0 0 24px}.gallery-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:12px 0 0}.gallery-item{display:grid;justify-items:center;gap:6px;padding:10px 4px;background:#26201e;border:1px solid var(--line);border-radius:6px;margin:0;color:var(--ink);text-align:center;font-size:.875rem}.gallery-item .portrait{width:min(84px,90%);height:auto;aspect-ratio:1}@media(max-width:690px){.art{min-height:270px}.art-caption{bottom:24px}.gallery-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<div class="shell">
+<header class="mast"><div class="brand"><span class="seal" aria-hidden="true">鉴</span>千古照面</div><div class="meta">中国古代人物性格测试</div></header>
+<main>
+<section class="hero" id="home">
+<div><p class="eyebrow">从日常选择认识自己</p><h1>你最像哪位<br><span>古代人物？</span></h1><p class="intro">遇到分歧，你先讲道理还是先听感受？计划被打乱，你会另作安排还是顺势而行？答完 16 道情境题，看看你的处事方式与哪位古人最相近。</p><div class="actions"><button type="button" class="btn primary" id="start">开始测试</button><span class="meta">约 3 分钟 · 12 位历史人物</span></div></div>
+<div class="art" aria-hidden="true"><div class="hero-portraits" id="hero-portraits"></div><div class="art-caption">以古人为镜</div></div>
+</section>
+<details class="gallery" id="gallery"><summary>查看 12 位人物的像素图鉴</summary><div class="gallery-grid" id="gallery-grid"></div></details>
+<section class="quiz card" id="quiz" hidden>
+<form id="form"><div class="quiz-top"><span id="step"></span><span id="complete"></span></div><progress id="progress" max="16" value="0" aria-label="已完成题目"></progress>
+<fieldset><legend id="question" tabindex="-1"></legend><div id="choices"></div></fieldset>
+<div class="actions quiz-actions"><button type="button" class="btn" id="back">上一题</button><button type="submit" class="btn primary" id="next">下一题</button></div></form>
+</section>
+<section class="result card" id="result" hidden aria-label="测试结果"></section>
+</main>
+<footer class="foot"><span>人物性格为根据史实创作的趣味解读。</span><span>答题数据仅在当前页面使用。</span></footer>
+</div>
+<script>
+"use strict";
+
+const dimensions = [
+  ["交流方式","独处整理","交流碰撞","你更常独自梳理想法","你更容易在交流中理清想法"],
+  ["获取信息","事实细节","整体联想","你更信任可核实的细节","你更容易看到信息之间的联系"],
+  ["取舍标准","逻辑准则","人情价值","你更看重一致的判断标准","你更看重决定对人的影响"],
+  ["行事节奏","提前筹划","临场调整","你倾向先把安排理清","你愿意给变化留出空间"]
+];
+
+// Each item provides two valid approaches. Alternating which end appears first reduces position bias.
+const questions = [
+  [0,"参加一场几乎没有熟人的聚会，你通常会怎么做？","先观察一会儿，遇见聊得来的再深入聊","主动打招呼，边聊边找到共同话题"],
+  [1,"接手一个陌生项目，你第一步更想了解什么？","看看实际样例和过去发生过什么","问清整体目标，想想能把它做成什么"],
+  [2,"两套方案各有取舍，团队很难达成一致。你会先做什么？","约定同一套评判标准，再逐项比较","听听各方有什么顾虑，再寻找能接受的安排"],
+  [3,"和朋友去一座新城市玩，你更喜欢怎样安排？","提前定好主要去处和时间","只留几个大致方向，到当地再决定"],
+  [0,"一个新点子刚冒出来时，你更习惯怎样理清它？","找人聊聊，在来回问答中理清它","先写下来或自己想一阵，再拿出去聊",true],
+  [1,"读完一段陌生的历史，你最可能记住什么？","这件事和其他时代的故事有什么相似之处","当时有哪些人、做了什么、留下了什么材料",true],
+  [2,"朋友搞砸了一个重要任务，来问你的意见。你更可能怎么开口？","先问对方最难受或最在意的是什么","先和对方把事情经过捋一遍，看看卡在哪里",true],
+  [3,"手头有一个两周后交付的个人项目，你更自在的做法是？","先做一版探索方向，进度随发现调整","先拆成几个阶段，为每段留出时间",true],
+  [0,"忙完一周之后，哪种休息更能让你恢复精力？","留半天给自己，散步、阅读或做点手头事","约上熟人聊聊近况，做些大家都喜欢的事"],
+  [1,"听完一场关于新做法的分享，你更可能追问什么？","有没有实际做过？条件和结果是什么？","思路能否迁移到别的领域？还能延伸出什么？"],
+  [2,"一个成员没按约定交付，团队要决定如何处理。你会先考虑？","按事先说好的原则处理，让大家知道标准","了解对方的处境，看看安排能不能兼顾彼此"],
+  [3,"周末计划因天气临时取消，你的第一反应更接近？","重新确认时间和路线，把替代安排定下来","先出门或先歇一会儿，看看接下来想做什么"],
+  [0,"参加一个需要共同构思的活动，你通常怎样贡献点子？","先把不成熟的想法说出来，接着大家的话继续想","先听一轮，独自整理后再说出成形的想法",true],
+  [1,"学一项新技能时，哪一种教程更吸引你？","给我一张思路图，我想知道还能把它用在哪里","给我一个完整示范，我想照着试一遍",true],
+  [2,"你只能把最后一个活动名额分给一个人，你更倾向？","给机会最少、也最能从活动中受益的人","按照事先公布的排序规则决定",true],
+  [3,"离交稿还有几天，你突然想到一个更有意思的方向。你会？","花一点时间试一试，再决定是否改变方向","先完成定好的版本，把新想法记到下次",true]
+];
+
+// Coordinates follow the displayed dimension order, from -1 (left) to +1 (right).
+const profiles = [
+  ["李清照","宋代 · 词人","清","把感受写成文字",[ -.85,.65,.90,-.25],"李清照以词闻名，也在《金石录后序》中记述了她与赵明诚搜集金石书画及后来流离的经历。","从她在词与后序中对个人体验的书写，取其善于观察与表达感受的一面。","https://www.dpm.org.cn/journal_detail/113369.html"],
+  ["诸葛亮","三国 · 蜀汉丞相","谋","落子之前先看全局",[-.55,.85,-.65,-.95],"诸葛亮辅佐刘备，后任蜀汉丞相。陈寿《三国志》记载了他对天下形势的分析与治理蜀汉的经历。","从他分析形势、安排长远事务的经历，取其擅长统筹的一面。","https://m.nanyang.gov.cn/2020/07-06/295653.html"],
+  ["武则天","唐代至武周 · 政治家","武","主动把局面握在手里",[.85,.85,-.90,-.65],"武则天在唐高宗时期参与朝政，后于 690 年改国号为周，成为武周皇帝。","从她长期参与和主导朝政的经历，取其主动改变局面、重视长远布局的一面。","https://www.lvliang.gov.cn/zjll/mlll/lsmr/200702/t20070201_231958.html"],
+  ["苏轼","北宋 · 文学家","苏","在变动中找到余地",[.65,.70,.85,.90],"苏轼被贬黄州期间写下《赤壁赋》等作品，他在黄州的生活也与“东坡”之号相连。","从他在生活变化中继续创作的经历，取其擅长从新角度看待处境的一面。","https://zh.wikisource.org/wiki/宋史/卷338"],
+  ["班昭","东汉 · 史学家","班","把复杂的事逐项理清",[-.90,-.85,-.55,-.85],"班昭在兄长班固去世后参与续成《汉书》，也曾在宫中教授经史。","从她整理史籍、接续未竟工作的经历，取其重事实、善于耐心推进的一面。","https://www.baoji.gov.cn/col26/col95/201705/t20170525_10392.html"],
+  ["李白","唐代 · 诗人","白","让想象带路",[.55,.98,-.30,.98],"李白曾游历多地，《梦游天姥吟留别》等诗中常见雄奇的景象与自由的想象。","从他把行旅与想象写进诗中的方式，取其乐于探索、不拘成规的一面。","https://zh.wikisource.org/wiki/夢遊天姥吟留別"],
+  ["秦良玉","明代 · 将领","秦","把责任落到行动上",[.80,-.80,.65,-.95],"秦良玉统领白杆兵，多次奉命出征。她的事迹见于《明史·秦良玉传》。","从她组织队伍并长期承担职责的经历，取其善于动员、重视准备的一面。","https://dfz.cq.gov.cn/zqlswh/rwby_417819/202311/t20231102_12511084.html"],
+  ["张骞","西汉 · 外交使者","骞","踏出去，再找到路",[.87,-.67,-.63,.86],"张骞两度奉汉武帝之命出使西域，将沿途见闻带回汉朝，为此后的往来提供了重要信息。","从他的出使和实地见闻，取其在陌生环境里主动接触、及时调整的一面。","https://hzdqw.hanzhong.gov.cn/hzdfz/zjsy/202504/00e08eb6f68740d680e5348982cfcc54.shtml"],
+  ["黄道婆","宋末元初 · 棉纺织技艺传授者","纺","让好办法用起来",[.70,-.90,.85,.40],"《南村辍耕录》记载，黄道婆回到松江乌泥泾后，向当地人传授棉纺织技艺。","从她把实用技艺传给当地人的事迹，取其重实践、乐于分享的一面。","https://zh.wikisource.org/wiki/南村輟耕錄"],
+  ["司马迁","西汉 · 史学家","史","把碎片连成一部历史",[-.78,.60,-.63,-.48],"司马迁撰成《史记》，以本纪、表、书、世家和列传记述人物与制度，并在篇末留下自己的评论。","从他梳理跨时代史事、形成个人判断的工作，取其重视长线脉络的一面。","https://www.nopss.gov.cn/n1/2024/0221/c458483-40180418.html"],
+  ["薛涛","唐代 · 诗人","涛","把交流变成灵感",[.80,.58,.90,-.65],"薛涛在蜀地写诗，与当时文人有诗歌唱和。传世作品中有《送友人》等诗。","从她用诗回应友人和时代的作品，取其重视交流、善于表达的一面。","https://zh.wikisource.org/wiki/全唐詩/卷803"],
+  ["徐霞客","明代 · 旅行家","游","用脚步验证好奇心",[-.70,-.90,-.62,.94],"徐霞客长期旅行考察，将山川水系、洞穴和沿途见闻记入游记。","从他的实地观察与逐日记录，取其独立探索、随见闻调整行程的一面。","https://wwj.hunan.gov.cn/wwj/c100310/c100311/202405/t20240520_33306794.html"]
+];
+
+const byId = id => document.getElementById(id);
+const answers = Array(questions.length).fill(null);
+let index = 0;
+
+// Original 32 × 32 portraits. Each row defines a palette, headwear, hairstyle and prop.
+const portraits = {
+  清:["#47344b","#d989a2","#803857","#ffe1ab","flower","side","book"],
+  谋:["#263f42","#a4b6b4","#4d747f","#f3ddb2","cap","goatee","fan"],
+  武:["#523135","#cf4e41","#8f292e","#ffd279","crown","side","pendant"],
+  苏:["#433748","#ab7997","#76566e","#f4c997","soft","beard","brush"],
+  班:["#304047","#689fa5","#39747a","#f1cb9d","pin","side","scroll"],
+  白:["#314457","#c9dae0","#617e9b","#ffe0a1","ribbon","goatee","cup"],
+  秦:["#3c3541","#ac6171","#693a51","#fbc384","helmet","side","armor"],
+  骞:["#544132","#c68a58","#744831","#f9d18a","hood","beard","staff"],
+  纺:["#414b38","#91a361","#596d3c","#f9d899","wrap","side","spool"],
+  史:["#3c3840","#927caa","#554668","#efd1a5","tall","beard","scroll"],
+  涛:["#513541","#db796b","#972f54","#ffd395","double","side","paper"],
+  游:["#34453f","#7f9e82","#476d64","#ffe0a0","straw","goatee","staff"]
+};
+
+function portraitMarkup(profile, decorative = false) {
+  return `<canvas class="portrait" width="32" height="32" data-portrait="${profile[2]}" ${decorative ? 'aria-hidden="true"' : `role="img" aria-label="${profile[0]}的像素头像"`}></canvas>`;
+}
+
+function drawPortraits(container) {
+  for (const canvas of container.querySelectorAll("[data-portrait]")) {
+    const [back,robe,shade,gold,hat,hair,prop] = portraits[canvas.dataset.portrait];
+    const ctx = canvas.getContext("2d");
+    const ink = "#261e28", skin = "#f2bf97", shadow = "#d88e70", light = "#ffdab0";
+    const pixels = (color, blocks) => {
+      ctx.fillStyle = color;
+      for (const block of blocks) ctx.fillRect(...block);
+    };
+    pixels(back,[[0,0,32,32]]);
+    pixels(shade,[[0,30,32,2],[2,2,2,1],[2,3,1,2],[28,2,2,1],[29,3,1,2],[2,26,1,2],[29,26,1,2]]);
+    ctx.globalAlpha = .30;
+    pixels(robe,[[11,2,10,1],[7,3,18,2],[5,5,22,3],[4,8,24,13],[5,21,22,3],[8,24,16,2]]);
+    ctx.globalAlpha = 1;
+    pixels(gold,[[6,10,1,3],[5,11,3,1],[25,7,1,3],[24,8,3,1],[27,19,1,1]]);
+    pixels(ink,[[8,24,16,8],[6,26,20,6],[4,29,24,3],[10,7,12,15],[8,10,16,9]]);
+    pixels(shade,[[8,26,16,6],[6,29,20,3]]);
+    pixels(robe,[[9,25,14,7],[7,28,6,4],[21,28,4,4]]);
+    pixels(light,[[13,24,7,2],[14,26,5,1],[15,27,3,1]]);
+    pixels(shade,[[11,25,2,2],[12,27,2,1],[13,28,2,1],[14,29,2,1],[15,30,2,2],[20,25,2,2],[19,27,2,1],[18,28,2,1]]);
+    pixels(gold,[[11,27,1,1],[12,28,1,1],[13,29,1,1],[14,30,1,2]]);
+    pixels(shadow,[[14,21,4,4],[9,15,3,4],[20,15,3,4]]);
+    pixels(skin,[[11,11,10,9],[12,20,8,2],[14,22,4,1]]);
+    pixels(light,[[12,12,7,2],[12,14,2,1],[16,17,2,1]]);
+    pixels(shadow,[[11,18,2,1],[19,18,2,1],[20,13,1,5],[18,20,2,1]]);
+    pixels(ink,[[12,15,2,1],[18,15,2,1],[13,16,1,1],[18,16,1,1]]);
+    pixels("#a35c59",[[15,20,2,1]]);
+    if (hair === "side") {
+      pixels(ink,[[10,10,3,4],[19,10,3,5],[8,15,2,6],[22,15,2,6],[9,20,1,2],[22,20,1,2]]);
+      pixels(gold,[[9,19,1,2],[22,19,1,2]]);
+    } else {
+      pixels(ink,[[10,11,2,3],[20,11,2,3],[14,19,1,1],[17,19,1,1],[15,21,2,3]]);
+      if (hair === "beard") pixels(ink,[[12,20,2,2],[18,20,2,2],[13,22,6,2],[14,24,4,2],[15,26,2,1]]);
+    }
+    const headwear = {
+      flower:[[9,8,14,3],[11,6,10,2],[15,4,6,3]],
+      cap:[[8,9,16,3],[11,4,10,5],[13,3,6,1],[7,11,4,1],[21,11,4,1]],
+      crown:[[8,7,16,4],[10,5,12,2],[12,3,8,2]],
+      soft:[[8,9,16,3],[10,6,13,3],[12,4,10,2],[22,10,4,3]],
+      pin:[[9,8,14,3],[12,6,9,2],[14,4,5,2]],
+      ribbon:[[9,8,14,3],[11,6,10,2],[14,4,5,2],[22,7,4,2],[25,8,2,4]],
+      helmet:[[8,8,16,4],[10,6,12,2],[13,4,6,2],[8,12,3,6],[21,12,3,6]],
+      hood:[[8,8,16,4],[10,6,12,2],[12,4,8,2],[21,11,3,7]],
+      wrap:[[9,8,14,3],[11,6,10,2],[14,4,7,2],[22,10,2,5]],
+      tall:[[9,9,14,3],[12,4,8,5],[13,2,6,2]],
+      double:[[9,8,14,3],[9,5,5,3],[18,5,5,3],[10,4,3,1],[19,4,3,1]],
+      straw:[[6,10,20,2],[8,8,16,2],[11,6,10,2],[13,5,6,1]]
+    };
+    pixels(["helmet","straw","hood","wrap"].includes(hat) ? shade : ink,headwear[hat]);
+    const trim = {
+      flower:[[11,8,6,1],[19,5,2,5],[18,6,4,2]],
+      cap:[[9,10,14,1],[12,5,8,1],[15,8,2,2]],
+      crown:[[8,8,16,2],[10,5,2,2],[15,3,2,5],[20,5,2,2],[9,11,1,4],[22,11,1,4]],
+      soft:[[10,8,12,1],[12,5,7,1]],
+      pin:[[8,6,15,1],[15,4,3,1],[22,7,1,2]],
+      ribbon:[[9,9,14,1],[23,8,3,1],[26,10,1,2]],
+      helmet:[[9,10,14,1],[15,5,2,5],[13,3,6,2],[8,15,2,1],[22,15,2,1]],
+      hood:[[9,9,14,1],[12,6,8,1],[22,12,1,4]],
+      wrap:[[10,8,11,1],[13,6,8,1],[17,4,4,1],[22,11,1,3]],
+      tall:[[13,3,6,1],[9,10,14,1],[15,6,2,3]],
+      double:[[10,6,3,1],[19,6,3,1],[12,9,8,1],[21,10,1,3]],
+      straw:[[7,10,18,1],[10,8,12,1],[13,6,6,1],[10,12,1,3],[21,12,1,3]]
+    };
+    pixels(gold,trim[hat]);
+    const props = {
+      book:[[21,24,8,7],[22,23,6,1]],
+      fan:[[22,20,5,2],[21,22,8,2],[22,24,6,2],[24,26,2,5]],
+      pendant:[[15,28,3,3],[16,27,1,1]],
+      brush:[[23,26,2,4],[24,23,2,5],[25,21,2,4],[26,20,2,2]],
+      scroll:[[22,24,6,5],[21,23,2,7],[27,23,2,7]],
+      cup:[[22,24,7,2],[23,26,5,2],[24,28,3,2]],
+      armor:[[7,26,5,4],[20,26,5,4],[8,30,4,1],[20,30,4,1]],
+      staff:[[26,20,2,12],[27,18,2,3]],
+      spool:[[23,24,5,6],[22,24,7,1],[22,29,7,1]],
+      paper:[[21,24,8,6],[22,23,6,1]]
+    };
+    pixels(gold,props[prop]);
+    const propDetails = {
+      book:[[24,24,1,6],[26,26,2,1]],fan:[[23,22,1,3],[25,21,1,4],[27,22,1,2]],
+      pendant:[[16,29,1,1]],brush:[[26,20,2,2]],scroll:[[23,25,3,1],[23,27,4,1]],
+      cup:[[23,25,5,1]],armor:[[8,27,3,1],[21,27,3,1],[9,29,2,1],[21,29,2,1]],
+      staff:[[27,21,1,11],[27,18,2,1]],spool:[[23,26,5,1],[23,28,5,1]],paper:[[23,25,3,1],[23,27,4,1]]
+    };
+    pixels(shade,propDetails[prop]);
+  }
+}
+
+function show(page) {
+  for (const id of ["home","quiz","result"]) byId(id).hidden = id !== page;
+  byId("gallery").hidden = page !== "home";
+  window.scrollTo(0,0);
+}
+
+function renderQuestion() {
+  const [,title,first,second,reversed] = questions[index];
+  const [left,right] = reversed ? [second,first] : [first,second];
+  const leftOptions = ["很像我","比较像我"].map((strength,i) => [left,strength,i - 2]);
+  const rightOptions = ["比较像我","很像我"].map((strength,i) => [right,strength,i + 1]);
+  const options = [...leftOptions,...rightOptions];
+  if (reversed) options.reverse();
+  byId("step").textContent = `第 ${index + 1} / ${questions.length} 题`;
+  const count = answers.filter(answer => answer !== null).length;
+  byId("complete").textContent = `已答 ${count} 题`;
+  byId("progress").value = count;
+  byId("question").textContent = title;
+  byId("choices").innerHTML = options.map(([label,strength,value]) =>
+    `<label class="option"><input type="radio" name="answer" value="${value}" ${answers[index] === value ? "checked" : ""}><span>${label}<br><small class="meta">${strength}</small></span></label>`
+  ).join("");
+  byId("back").disabled = index === 0;
+  byId("next").disabled = answers[index] === null;
+  byId("next").textContent = index === questions.length - 1 ? "查看结果" : "下一题";
+  byId("question").focus();
+}
+
+function assess(responses) {
+  const scores = dimensions.map(() => 0);
+  const max = dimensions.map(() => 0);
+  questions.forEach(([axis], i) => { scores[axis] += responses[i]; max[axis] += 2; });
+  const vector = scores.map((score, axis) => score / max[axis]);
+  const ranked = profiles.map(profile => ({
+    profile,
+    distance: Math.round(profile[4].reduce((sum,value,axis) => sum + (value - vector[axis]) ** 2,0) * 1000000) / 1000000
+  })).sort((a,b) => a.distance - b.distance);
+  return {vector,ranked};
+}
+
+function renderResult() {
+  const {vector,ranked} = assess(answers);
+  const [name,era,seal,headline,coordinates,history,inspiration,url] = ranked[0].profile;
+  const strongest = vector.map((value, axis) => ({value,axis}))
+    .filter(({value,axis}) => value * coordinates[axis] > 0)
+    .sort((a,b) => Math.abs(b.value) - Math.abs(a.value)).slice(0,2);
+  const reason = strongest.length
+    ? strongest.map(({value,axis}) => dimensions[axis][value < 0 ? 3 : 4]).join("，") + "。"
+    : "你的四项得分整体较接近中间位置，结果由四项合计的距离决定。";
+  const tied = ranked.filter(item => item.distance === ranked[0].distance);
+  const others = ranked.slice(1,Math.max(3,tied.length));
+  byId("result").innerHTML = `
+    <p class="eyebrow">${tied.length > 1 ? "并列最像的人物之一" : "你最像的历史人物"}</p>
+    <div class="result-head">${portraitMarkup(ranked[0].profile)}<div><h2 class="section-title" id="result-title" tabindex="-1">${name}</h2><p class="profile">${era} · ${headline}</p></div></div>
+    <h3>为什么是他 / 她</h3><p>${reason}${inspiration}</p>
+    <h3>四个性格维度</h3>
+    <div class="dimensions">${dimensions.map(([label,left,right],axis) => {
+      const value = vector[axis], percent = (value + 1) * 50;
+      return `<div class="dimension"><b>${label}</b><div class="track" aria-hidden="true"><span class="marker" style="left:${percent}%"></span></div><small>${left} / ${right} · ${value === 0 ? "居中" : "偏向" + (value < 0 ? left : right)}</small></div>`;
+    }).join("")}</div>
+    <h3>历史中的${name}</h3><p class="muted">${history} <a href="${url}" target="_blank" rel="noopener noreferrer">查看人物资料</a></p>
+    <details><summary>${tied.length > 1 ? "并列及其他相近人物" : "其他相近人物"}</summary>${others.map(({profile,distance}) => `<div class="alt">${portraitMarkup(profile)}<div><b>${profile[0]}</b> · ${distance === ranked[0].distance ? "并列第一 · " : ""}${profile[3]}<p>${profile[5]} <a href="${profile[7]}" target="_blank" rel="noopener noreferrer">查看人物资料</a></p></div></div>`).join("")}</details>
+    <details><summary>匹配规则</summary><p>每道题按选项方向与强度给一个维度计分。每个维度四题，得分介于 −8 与 +8，除以 8 后换算到 −1 至 +1。把你的四项得分和十二位人物的预设倾向比较，四项差值的平方和越小，匹配越靠前。并列会在结果中标出。四个维度借鉴了 MBTI 的双向偏好结构，人物匹配是娱乐性解读。</p></details>
+    <div class="actions"><button class="btn primary" id="restart" type="button">重新测试</button><button class="btn" id="review" type="button">修改答案</button></div>`;
+  byId("restart").onclick = start;
+  byId("review").onclick = () => { index = questions.length - 1; show("quiz"); renderQuestion(); };
+  drawPortraits(byId("result"));
+  show("result");
+  byId("result-title").focus();
+}
+
+function start() {
+  index = 0;
+  answers.fill(null);
+  show("quiz");
+  renderQuestion();
+}
+
+byId("start").onclick = start;
+byId("hero-portraits").innerHTML = [profiles[1],profiles[2],profiles[0]].map(profile => portraitMarkup(profile,true)).join("");
+byId("gallery-grid").innerHTML = profiles.map(profile => `<figure class="gallery-item">${portraitMarkup(profile,true)}<figcaption>${profile[0]}</figcaption></figure>`).join("");
+drawPortraits(byId("hero-portraits"));
+drawPortraits(byId("gallery-grid"));
+byId("form").addEventListener("change", event => {
+  if (event.target.name !== "answer") return;
+  answers[index] = Number(event.target.value);
+  const count = answers.filter(answer => answer !== null).length;
+  byId("complete").textContent = `已答 ${count} 题`;
+  byId("progress").value = count;
+  byId("next").disabled = false;
+});
+byId("back").onclick = () => { if (index > 0) { index--; renderQuestion(); } };
+byId("form").addEventListener("submit", event => {
+  event.preventDefault();
+  if (answers[index] === null) return;
+  if (index < questions.length - 1) { index++; renderQuestion(); }
+  else if (answers.every(answer => answer !== null)) renderResult();
+});
+</script>
+</html>
